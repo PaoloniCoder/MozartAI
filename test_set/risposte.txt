@@ -1,0 +1,8 @@
+# spartito | numero del rigo | simboli
+# Trascrizioni dai ritagli delle tre foto fornite. Le condizioni diverse sono
+# derivate digitalmente dalla stessa foto (vedi README.md in questa cartella).
+# Computer Song: trascritta solo la nota superiore degli accordi in chiave di violino.
+kass-theme | 1 | clef-G2 keySignature-CM timeSignature-3/4 rest-eighth note-E4_eighth tie note-E4_sixteenth note-F4_sixteenth note-E4_sixteenth note-D#4_sixteenth note-E4_eighth note-A4_eighth barline note-B4_half. barline rest-eighth note-E4_eighth tie note-E4_sixteenth note-F4_sixteenth note-E4_sixteenth note-D#4_sixteenth note-E4_eighth note-B4_eighth barline note-A4_half.
+valzer | 1 | clef-G2 keySignature-FM timeSignature-3/4 rest-quarter note-F5_quarter note-F5_quarter barline rest-quarter note-F5_quarter note-F5_quarter barline rest-quarter note-F5_quarter note-F5_quarter barline rest-quarter note-F5_quarter note-F5_quarter barline multirest-1 barline note-A4_quarter rest-quarter rest-quarter
+valzer | 2 | clef-G2 keySignature-FM timeSignature-3/4 note-A4_quarter rest-quarter rest-quarter barline note-F4_half. tie barline note-F4_half. tie barline note-F4_half. tie barline note-F4_half rest-quarter barline note-A4_half. barline note-F4_half note-E4_quarter barline note-D4_half. barline rest-quarter note-D4_quarter note-E4_quarter
+computer-song | 1 | clef-G2 keySignature-CM timeSignature-4/4 rest-quarter note-Db4_quarter rest-eighth note-Db4_eighth rest-quarter barline rest-quarter note-Db4_quarter rest-eighth note-Db4_eighth rest-quarter
